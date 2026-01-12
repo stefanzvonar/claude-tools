@@ -45,3 +45,15 @@ claude plugin install ralph-loop-beads@stefan-claude-tools
 **Requirements:**
 - [beads](https://github.com/anthropics/beads) CLI installed
 - Git repository with `.beads/` directory
+
+**Generated Files:**
+
+The plugin creates files in `.claude/` for session state:
+- `ralph-loop-state.json` - iteration counter
+- `ralph-progress.md` - handoff notes between iterations
+
+Add to your `.gitignore`:
+```
+.claude/ralph-*
+.claude/settings.local.json
+```
