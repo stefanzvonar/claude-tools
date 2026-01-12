@@ -1,0 +1,10 @@
+{
+  "name": "ralph-loop-beads",
+  "version": "1.0.0",
+  "description": "Ralph Playbook methodology for beads issue tracking - fresh context loops with backpressure",
+  "author": {
+    "name": "Stefan Zvonar",
+    "email": "stefan@zvonar.com"
+  },
+  "homepage": "https://github.com/stefanzvonar/claude-tools"
+}

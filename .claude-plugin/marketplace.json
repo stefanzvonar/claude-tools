@@ -1,0 +1,23 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "stefan-claude-tools",
+  "description": "Stefan's Claude Code plugins",
+  "owner": {
+    "name": "Stefan Zvonar",
+    "email": "stefan@zvonar.com"
+  },
+  "plugins": [
+    {
+      "name": "ralph-loop-beads",
+      "description": "Ralph Playbook methodology for beads - fresh context loops with backpressure",
+      "version": "1.0.0",
+      "author": {
+        "name": "Stefan Zvonar",
+        "email": "stefan@zvonar.com"
+      },
+      "source": "./plugins/ralph-loop-beads",
+      "category": "development",
+      "homepage": "https://github.com/stefanzvonar/claude-tools"
+    }
+  ]
+}
